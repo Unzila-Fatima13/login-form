@@ -1,0 +1,71 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e0e5ec;
+    font-family:Arial, Helvetica, sans-serif;
+    }
+
+.neumorphic {
+ background:#e0e5ec;
+ border-radius: 20px;
+box-shadow: inset 10px 10px 20px #a3b1c6, inset -10px -10px 20px #ffffff; /*outer shadow and inner light*/
+}
+.neumorphic-inset {
+background: #e0e5ec; 
+border-radius: 20px;
+box-shadow: inset 10px 10px 20px #a3b1c6, inset -10px -10px 20px #ffffff; /* insert shadow */
+}
+.neumorphic-card {
+display: flex;
+flex-direction: column; 
+justify-content: center;
+ align-items: center;
+padding: 30px;
+ width: 300px;
+ text-align:center;
+}
+h1 {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.neumorphic-input {
+    padding: 15px;
+    width: 200px;
+    font-size: 15px;
+    color: gray;
+    border: none;
+    outline: none;
+    margin-bottom: 30px;
+}
+.neumorphic-button{
+    padding: 15px 30px;
+    font-size: 20px;
+    color: grey;
+     border: none;
+    outline: none;
+
+}
+.para{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+   
+}
+p{
+    color: rgb(89, 86, 86);
+     margin: 5px 0;
+}
+a{
+    color: blue;
+    
+}
+
+
+
+
+
+
